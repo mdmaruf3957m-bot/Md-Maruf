@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: chrome-profile-manager-pro
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 3000
+      - key: CPMP_DATA_DIR
+        value: /var/data/cpmp
+    disk:
+      name: cpmp-persistent-data
+      mountPath: /var/data/cpmp
+      sizeGB: 10

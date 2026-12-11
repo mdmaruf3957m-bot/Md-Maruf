@@ -1,0 +1,6 @@
+{
+  "name": "Chrome Profile Manager Pro",
+  "description": "Multi-profile Chromium browser workspace with isolated sessions, encrypted credential vault, extension manager, live mobile viewports, and Windows desktop packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

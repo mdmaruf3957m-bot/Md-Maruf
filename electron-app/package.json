@@ -1,0 +1,32 @@
+{
+  "name": "chrome-profile-manager-pro",
+  "version": "1.0.0",
+  "description": "Chrome Profile Manager Pro - Windows Desktop Multi-Profile Browser & Chrome Integration Suite",
+  "main": "dist-electron/main.js",
+  "author": "Chrome Profile Manager Pro",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc -p tsconfig.electron.json",
+    "dist:win": "npm run build && electron-builder --win nsis portable",
+    "dist:nsis": "npm run build && electron-builder --win nsis",
+    "dist:portable": "npm run build && electron-builder --win portable"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.10",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^35.1.5",
+    "electron-builder": "^26.0.12",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}

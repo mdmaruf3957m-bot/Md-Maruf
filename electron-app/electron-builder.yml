@@ -1,0 +1,29 @@
+appId: com.cpmp.chromeprofilemanagerpro
+productName: Chrome Profile Manager Pro
+copyright: Copyright © 2026 Chrome Profile Manager Pro
+directories:
+  output: dist-installer
+  buildResources: resources
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: resources/icon.png
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Chrome Profile Manager Pro
+  deleteAppDataOnUninstall: false
+portable:
+  artifactName: Chrome-Profile-Manager-Pro-${version}-Portable.exe

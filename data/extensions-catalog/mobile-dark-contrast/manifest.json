@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Adaptive Dark Reader",
+  "version": "1.8.0",
+  "description": "Enhances form and text legibility on bright pages.",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
